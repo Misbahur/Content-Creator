@@ -1,0 +1,39 @@
+{
+  "title": "Osidura 3D: Budaya Lokal Ternyata Sekeren Ini Lho!",
+  "voice": "id-ID-ArdiNeural",
+  "speed": 1.05,
+  "lead": 0.35,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "Budaya Osing Banyuwangi (udeng batik khas Osing)",
+    "Budaya Madura (kaos garis merah-putih Sakera)"
+  ],
+  "lines": [
+    {
+      "text": "Tau gak sih?",
+      "caps": "Tau *gak sih?"
+    },
+    {
+      "text": "Budaya lokal ternyata sekeren ini lho kalau dibikin modern!",
+      "caps": "Budaya *lokal | ternyata *sekeren | *ini lho..."
+    },
+    {
+      "text": "Lihat aja udeng batik Osing yang dipadu sama kaos garis Sakera,",
+      "caps": "*Udeng batik | dan kaos *Sakera,"
+    },
+    {
+      "text": "sambil nongkrong bawa kopi di kafe atau jalan ke pasar malam.",
+      "caps": "bawa *kopi | ke *pasar malam."
+    },
+    {
+      "text": "Mau cerita santai atau bikin podcast di studio neon juga tetap masuk!",
+      "caps": "Bikin *podcast | tetap *masuk!"
+    },
+    {
+      "text": "Jadi, topik seru apa nih yang mau kita bahas berikutnya?",
+      "caps": "Topik *seru apa | *berikutnya?"
+    }
+  ]
+}

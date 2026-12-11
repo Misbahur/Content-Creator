@@ -1,0 +1,19 @@
+# finished video projects (renders, audio, data) are kept locally only
+videos/
+
+# python
+__pycache__/
+*.pyc
+
+# local scratch / build output
+.tmp/
+renders/
+review/
+data/narration.wav
+data/mix.wav
+data/edge_words.json
+
+# os
+.DS_Store
+Thumbs.db
+desktop.ini

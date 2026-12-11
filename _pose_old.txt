@@ -1,0 +1,18 @@
+﻿  /** pose in degrees: spine/chest/head [x, y, z]; shL/shR [x (forward +), y, z (out +)]; elL/elR bend; hipL/hipR [x (forward +), y, z]; knL/knR bend */
+  pose(q) {
+    const r3 = (g, a = [0, 0, 0]) => g.rotation.set(D(a[0]), D(a[1]), D(a[2]));
+    r3(this.spine, q.spine); r3(this.head, q.head);
+    const elDeg = (v) => D(Array.isArray(v) ? v[0] : (v ?? 10));
+    r3(this.arm.L.sh, [-(q.shL?.[0] ?? 0), q.shL?.[1] ?? 0, -(q.shL?.[2] ?? 6)]); this.arm.L.el.rotation.set(-elDeg(q.elL), 0, 0);
+    r3(this.arm.R.sh, [-(q.shR?.[0] ?? 0), q.shR?.[1] ?? 0, q.shR?.[2] ?? 6]); this.arm.R.el.rotation.set(-elDeg(q.elR), 0, 0);
+    r3(this.leg.L.hip, [-(q.hipL?.[0] ?? 0), q.hipL?.[1] ?? 0, -(q.hipL?.[2] ?? 2)]); this.leg.L.kn.rotation.set(D(q.knL ?? 2), 0, 0);
+    r3(this.leg.R.hip, [-(q.hipR?.[0] ?? 0), q.hipR?.[1] ?? 0, q.hipR?.[2] ?? 2]); this.leg.R.kn.rotation.set(D(q.knR ?? 2), 0, 0);
+    if (this.lids) this.lids.forEach((l) => (l.rotation.x = 0.12 + (q.lid ?? 0) * 1.25));   // lid: -0.4 wide open â€¦ 0 normal â€¦ 1 closed
+    if (q.look && this.eyes) this.eyes.forEach((e) => e.rotation.set(D(q.look[1] || 0), D(q.look[0] || 0), 0));
+    if (this.mouthGroup) {
+      const m = Math.max(0, Math.min(1, q.mouth ?? 0));
+      if (m <= 0.02) this.mouthGroup.scale.set(0.01, 0.01, 0.01);
+      else this.mouthGroup.scale.set(0.75 + 0.35 * m, 0.22 + 0.65 * m, 1);
+    }
+    this.group.updateMatrixWorld(true);
+  }

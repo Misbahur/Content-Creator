@@ -1,0 +1,43 @@
+{
+ "duration": 17.124,
+ "voice": "id-ID-ArdiNeural",
+ "speed": 1.05,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Tau gak sih?",
+   "start": 0.35,
+   "end": 0.993
+  },
+  {
+   "i": 1,
+   "text": "Budaya lokal ternyata sekeren ini lho kalau dibikin modern!",
+   "start": 1.213,
+   "end": 3.807
+  },
+  {
+   "i": 2,
+   "text": "Lihat aja udeng batik Osing yang dipadu sama kaos garis Sakera,",
+   "start": 4.027,
+   "end": 6.727
+  },
+  {
+   "i": 3,
+   "text": "sambil nongkrong bawa kopi di kafe atau jalan ke pasar malam.",
+   "start": 7.107,
+   "end": 9.682
+  },
+  {
+   "i": 4,
+   "text": "Mau cerita santai atau bikin podcast di studio neon juga tetap masuk!",
+   "start": 9.902,
+   "end": 12.988
+  },
+  {
+   "i": 5,
+   "text": "Jadi, topik seru apa nih yang mau kita bahas berikutnya?",
+   "start": 13.208,
+   "end": 16.004
+  }
+ ]
+}

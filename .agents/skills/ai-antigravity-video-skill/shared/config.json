@@ -1,0 +1,20 @@
+{
+  "brand": {
+    "handle": "Misbahur_Rifqi",
+    "name": "Madura Swasta",
+    "watermark": "Madura Swasta | Misbahur_Rifqi",
+    "ctas": [
+      "Suka videonya? Like, Komen, Share & Follow ya!",
+      "Jangan lupa Like, Komen & Share ke temenmu! Follow juga ya!",
+      "Biar nggak ketinggalan, yuk Like, Komen, Share & Follow!",
+      "Dukung terus dengan Like, Komen, Share & Follow ya!",
+      "Komen pendapatmu di bawah! Jangan lupa Like, Share & Follow!"
+    ]
+  },
+  "audio": {
+    "narration_db": -19,
+    "music_db": -24,
+    "music_db_no_voice": -20,
+    "music_duck": 0.55
+  }
+}
