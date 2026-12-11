@@ -131,10 +131,6 @@ python -u tools/facebook-uploader/upload_facebook.py `
 
 ---
 
-## Keamanan Kredensial
+## Lisensi
 
-File kredensial dan token lokal **dikecualikan oleh `.gitignore`** dan tidak pernah di-commit ke repository:
-
-- `tools/youtube-uploader/client_secret.json`
-- `tools/youtube-uploader/token.json`
-- `tools/facebook-uploader/fb_config.json`
+Proyek ini menggunakan [MIT License](LICENSE).
