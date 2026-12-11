@@ -17,3 +17,10 @@ data/edge_words.json
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# YouTube API credentials & tokens (keep local only)
+tools/youtube-uploader/client_secret.json
+tools/youtube-uploader/token.json
+
+# Facebook Graph API credentials & tokens (keep local only)
+tools/facebook-uploader/fb_config.json
